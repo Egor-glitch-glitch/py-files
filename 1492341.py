@@ -15,4 +15,4 @@ while a<=b+0.01:
         p = round(a,2)
     a += 0.01
     n = a**3+12*a**2+36*a+5
-print(f"y1:{l},x1:{p},y2:{round(c,2)},x2:{k}")
+print(f"y1:{l},x1:{p},ydasas2:{round(c,2)},x2:{k}")
